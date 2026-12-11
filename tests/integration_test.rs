@@ -1,4 +1,3 @@
-use pretty_assertions::assert_eq;
 use sigmaos_test::eval;
 
 fn t(v: &[&str]) -> Vec<String> {

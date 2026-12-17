@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - test(1)/[ compatible conditional evaluator
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-test-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.

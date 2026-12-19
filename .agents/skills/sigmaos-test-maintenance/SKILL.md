@@ -1,6 +1,6 @@
 ---
 name: sigmaos-test-maintenance
-description: Maintain SigmaOS-test (system): test(1)/[ compatible conditional evaluator
+description: "Maintain SigmaOS-test (system): test(1)/[ compatible conditional evaluator"
 ---
 
 # SigmaOS-test Maintenance & Parity Skill

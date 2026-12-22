@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  test
+- Provides:  `test`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
